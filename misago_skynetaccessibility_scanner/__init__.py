@@ -1,0 +1,1 @@
+default_app_config = 'misago_skynetaccessibility_scanner.apps.MisagoSkynetScannerConfig'
